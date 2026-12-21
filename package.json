@@ -1,0 +1,41 @@
+{
+  "name": "@brainstaff/dsh-image-base64",
+  "version": "0.1.0",
+  "description": "Convert WebP model-request images to base64 PNG for DSH Desktop.",
+  "license": "MIT",
+  "homepage": "https://github.com/brainstaff/dsh-image-base64",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brainstaff/dsh-image-base64.git"
+  },
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "converter.js",
+    "request-image.js",
+    "runtime.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "scripts": {
+    "test": "node --test test/converter-unit.test.mjs test/package.test.mjs test/request-image.test.mjs test/runtime.test.mjs",
+    "test:desktop": "node test/run-desktop.mjs"
+  }
+}

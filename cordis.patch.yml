@@ -1,0 +1,4 @@
+- insert:
+    - id: image-base64-png-requests
+      name: '@brainstaff/dsh-image-base64'
+      config: {}

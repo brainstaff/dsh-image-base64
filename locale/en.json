@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PNG request images",
+    "description": "Converts WebP model-request images to base64 PNG for every model route using DSH Desktop's local attachments, including LM Studio and other OpenAI-compatible gateways. PNG and JPEG inputs pass through unchanged; alpha, cancellation, byte limits, and session history are preserved. The hard maxImageBytes cap is enforced; imageTargetBytes remains a preference. Up to two native conversions run concurrently with per-variant sharing and a bounded queue. Unloading rejects in-flight callers and restores DSH's default WebP encoding. Requires DSH Desktop's local attachment provider and installed Sharp runtime; arbitrary attachment providers are not supported. Processing and caching remain local, with a bounded cache of 32 images or 64 MiB."
+  }
+}
